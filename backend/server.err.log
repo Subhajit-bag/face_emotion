@@ -1,0 +1,42 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.33:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 548-279-295
+127.0.0.1 - - [27/Apr/2026 20:32:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:19] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:26] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:27] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:28] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:51] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:52] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:53] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:55] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:56] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:57] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:58] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:58] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:52:59] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:53:00] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:53:03] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:53:31] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:53:33] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:53:43] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:53:44] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:53:45] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:53:46] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:53:47] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:54:11] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:54:23] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:54:24] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:54:25] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:54:26] "POST /detect-emotion HTTP/1.1" 200 -
+127.0.0.1 - - [27/Apr/2026 20:55:48] "GET /health HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\Client\\Desktop\\office\\face emotion detection\\backend\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 548-279-295
+127.0.0.1 - - [27/Apr/2026 20:56:57] "GET /health HTTP/1.1" 200 -
